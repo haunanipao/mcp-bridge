@@ -1,0 +1,12 @@
+[
+  {
+    "id": "example-project",
+    "name": "Example Project",
+    "description": "A project shared by ChatGPT and Codex.",
+    "directory": "/absolute/path/to/example-project",
+    "contextFiles": [],
+    "permissions": { "read": true, "write": false },
+    "messaging": true,
+    "active": true
+  }
+]
